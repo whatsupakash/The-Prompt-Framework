@@ -1,4 +1,4 @@
-# Prompt Engineering 101
+# Recurring Payments - Prompt study using the The R-C-T-F-C-V framework
 
 A beginner-friendly collection of practical prompts and exercises for learning prompt engineering through real-world business scenarios.
 
