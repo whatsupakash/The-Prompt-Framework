@@ -1,159 +1,97 @@
-# Recurring Payments - Prompt study using the The R-C-T-F-C-V framework
+# Prompt Engineering 101
 
-A beginner-friendly collection of practical prompts and exercises for learning prompt engineering through real-world business scenarios.
+A beginner-friendly guide to writing better AI prompts through simple, practical business examples.
 
-This repository focuses on using AI effectively for **Business Analysis and Product Management**—with an emphasis on clear instructions, structured outputs, validation, and avoiding unsupported assumptions.
+## 1. What is Prompt Engineering?
 
-## Example: Recurring Payments — Business Analysis
+Prompt engineering is the process of giving AI clear instructions so it can produce useful, relevant and structured results.
 
-Use the prompt below to generate a structured Business Analysis document for a fintech mobile application's recurring-payments feature.
+## 2. Remember the R-C-T-F-C-V Framework
 
-### Reusable prompt
+Use this simple checklist whenever you write a prompt:
+
+| Framework | What to include | Example |
+|---|---|---|
+| **R – Role** | Who should AI act as? | Business Analyst |
+| **C – Context** | What is the situation? | A company needs a Contact Us form. |
+| **T – Task** | What should AI do? | Prepare requirements and test cases. |
+| **F – Format** | How should the answer look? | Headings and bullet points |
+| **C – Constraints** | What should AI avoid? | Don't invent missing rules. |
+| **V – Validation** | What should AI check? | Check completeness and consistency. |
+
+## 3. Practical Example: Contact Us Form
+
+**Business scenario:** A company wants to introduce a Contact Us form on its website so customers can submit queries.
+
+### Reusable Prompt
+
+Copy and paste this prompt into your preferred AI assistant.
 
 ```text
-# Recurring Payments Feature — Business Analysis
+# Contact Us Form – Business Analysis
 
-## 1. ROLE
-Act as a Senior Business Analyst with experience in fintech applications, digital banking and payment workflows.
+1. ROLE
+Act as a Business Analyst.
 
-Approach the task from a business requirements perspective, not a technical implementation perspective.
+2. CONTEXT
+A company wants to add a Contact Us form to its website.
 
-## 2. CONTEXT
-A fintech company wants to introduce a new feature that allows customers to schedule recurring payments through its mobile application.
+The form should allow customers to submit:
+- Name
+- Email address
+- Query or message
 
-The following business rules have not yet been defined:
-- Maximum permitted payment amount.
-- Supported payment frequencies.
+3. TASK
+Prepare a simple Business Analysis document containing:
+- Functional requirements
+- Three user stories
+- Acceptance criteria
+- Three test scenarios
 
-Other business rules may also be missing.
+4. FORMAT
+Organise the response using clear headings, bullet points and tables.
 
-## 3. TASK
-Prepare a structured Business Analysis document covering:
-1. Functional requirements.
-2. Exactly five user stories.
-3. Acceptance criteria for each user story.
-4. At least five negative test scenarios.
-5. Clarification questions for missing business rules.
+5. CONSTRAINTS
+- Use simple business language.
+- Do not invent additional features or business rules.
+- Highlight any missing information as TBD.
 
-## 4. INPUTS AND ASSUMPTIONS
-Use only the information provided in this prompt.
+6. VALIDATION
+Before finalising, check that:
+- All requested sections are included.
+- Exactly three user stories are provided.
+- Every user story has acceptance criteria.
+- Test scenarios cover basic and invalid inputs.
+- No unsupported assumptions are included.
 
-Follow these rules:
-- Clearly distinguish confirmed information from missing information.
-- Do not invent business rules.
-- Do not assume unspecified application behaviour.
-- If information is required but unavailable, mark it as TBD (To Be Decided).
-- Raise clarification questions wherever business decisions are required.
-
-## 5. OUTPUT FORMAT
-
-# Recurring Payments Feature
-
-## A. Functional Requirements
-- Write requirements using "The system shall..." statements.
-- Assign unique identifiers (FR-001, FR-002, etc.).
-- Keep each requirement specific and independently understandable.
-- Do not include unconfirmed business rules.
-
-## B. User Stories
-Create exactly five user stories.
-
-Follow this format:
-"As a [user], I want to [action], so that [benefit]."
-
-Assign unique identifiers (US-001, US-002, etc.).
-
-## C. Acceptance Criteria
-Provide acceptance criteria for every user story.
-
-Use Given-When-Then format.
-
-Ensure each criterion is:
-- Clear.
-- Specific.
-- Testable.
-- Consistent with the confirmed requirements.
-
-Mark unresolved behaviour as TBD rather than inventing expected outcomes.
-
-## D. Negative Test Scenarios
-Provide at least five negative test scenarios.
-
-For each scenario include:
-- Test Case ID.
-- Related requirement or user story ID.
-- Scenario description.
-- Test steps.
-- Expected result.
-
-Include invalid inputs, missing mandatory information and unsupported values.
-
-If the expected behaviour depends on an undefined business rule, explicitly mark it as TBD.
-
-## E. Clarification Questions
-Identify missing business rules and prepare questions for the product owner or relevant business stakeholders.
-
-Prioritise:
-- Maximum payment amount.
-- Supported payment frequencies.
-- Payment start date and end date.
-- Ability to modify, pause or cancel a schedule.
-- Handling insufficient account balance.
-- Payment failure handling.
-- Other relevant unresolved rules.
-
-Do not answer these questions on behalf of the business.
-
-## F. Requirements Traceability
-Provide a simple mapping between:
-- Functional requirements.
-- User stories.
-- Acceptance criteria.
-- Negative test scenarios.
-
-Highlight any gaps or dependencies.
-
-## 6. CONSTRAINTS
-- Do not invent or assume the maximum payment amount.
-- Do not invent or assume supported payment frequencies.
-- Do not invent any other unconfirmed business rules.
-- Keep the scope limited to recurring payment scheduling.
-- Do not include technical architecture, database design, code or UI wireframes.
-- Use simple, professional business language.
-- Avoid unnecessary complexity and duplication.
-
-## 7. VALIDATION
-Before finalising the document, verify:
-1. All requested deliverables are included.
-2. Exactly five user stories are provided.
-3. Every user story has acceptance criteria.
-4. All requirements have unique identifiers.
-5. No unconfirmed business rule is presented as fact.
-6. All unresolved rules are identified as TBD.
-7. Negative test scenarios are meaningful and testable wherever the required rules are defined.
-8. Requirement traceability is consistent.
-9. No contradictions exist between requirements, stories and acceptance criteria.
-10. The requested output structure is followed.
-
-## 8. FINAL INSTRUCTION
-Generate the complete Business Analysis document.
-
-Where information is missing, identify it clearly and raise clarification questions instead of making assumptions.
-
-Prioritise correctness, clarity, consistency and business applicability over the quantity of content.
+Generate the final document.
 ```
 
-## How to use it
+## 4. How to Use This Prompt
 
-1. Copy the prompt into your preferred AI assistant.
-2. Review the generated requirements and test scenarios.
-3. Validate all assumptions and TBD items with the relevant business stakeholders.
-4. Refine the prompt for your own project and business context.
+1. Copy the reusable prompt.
+2. Paste it into an AI assistant.
+3. Review the generated response.
+4. Check whether AI followed your instructions.
+5. Improve the prompt if something is missing.
 
-## Learning objective
+## 5. What Should You Learn From This Exercise?
 
-Use this example to practise role-based prompting, context setting, output structuring, constraints, validation, and requirements traceability.
+By completing this example, you will understand how to:
+
+- Assign a role to AI.
+- Provide relevant context.
+- Give clear instructions.
+- Control the response format.
+- Set boundaries and constraints.
+- Validate AI-generated outputs.
+
+## 6. Key Takeaway
+
+**Better instructions lead to more useful AI outputs.**
+
+Start simple. Be clear about what you want, what you don't want, and how the result should be checked.
 
 ---
 
-*Learning resource for educational purposes. AI-generated requirements should always be reviewed and validated before being used in a real project.*
+*Educational resource. Always review and validate AI-generated business requirements before using them in real projects.*
